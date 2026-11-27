@@ -36,14 +36,14 @@ working with Modulo Operator required time to solve it properly.
 
 **LeetCode: your submissions list showing today’s problems as Accepted**
 
+***LC 1342***
 ![LeetCode: your submissions list showing today’s problems as Accepted](images/03-1.jpg)
 
-**Screenshot: Print a right-angled triangle of `*` with n rows using nested loops**
-
+***LC 1281***
 ![Screenshot: Print a right-angled triangle of `*` with n rows using nested loops](images/03-2.jpg)
 
-**Screenshot 3**
 
+**Screenshot: Print a right-angled triangle of `*` with n rows using nested loops**
 ![Screenshot 3](images/03-3.jpg)
 
 ## Checklist

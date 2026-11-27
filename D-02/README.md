@@ -67,4 +67,4 @@ conditionals.
 
 **1:55–2:00 Log**
 
-- [ ] Save today’s programs in `cpp-sprint/D-02/Programs/`.
+- [x] Save today’s programs in `cpp-sprint/D-02/Programs/`.
